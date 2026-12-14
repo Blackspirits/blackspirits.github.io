@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hover Zoom+ test: shortcut keys while typing</title>
+</head>
+<body>
+<p><a href="https://upload.wikimedia.org/wikipedia/commons/a/a9/Example.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Example.jpg/120px-Example.jpg" alt="test image"></a></p>
+<p>Rich text editor (contenteditable):</p>
+<div contenteditable="true" style="border: 1px solid; padding: 4px; width: 300px">type here</div>
+<p>Input inside a shadow root:</p>
+<div id="host"></div>
+<p>Plain input (already ignored before this change):</p>
+<input>
+<script>
+  document.getElementById('host').attachShadow({ mode: 'open' }).innerHTML = '<input>';
+</script>
+</body>
+</html>
